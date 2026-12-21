@@ -1,0 +1,7 @@
+/photos/
+contact-sheet.jpg
+.env*
+*.log
+tests/
+/*.zip
+.vscode/

@@ -1,0 +1,16 @@
+node_modules
+.next
+.env*
+!.env.example
+.vercel
+/photos/
+contact-sheet.jpg
+*.log
+/*.zip
+/.vscode/*
+!/.vscode/settings.json
+/AGENTS.md
+*.pem
+*.key
+*.tsbuildinfo
+next-env.d.ts
